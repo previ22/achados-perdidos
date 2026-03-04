@@ -94,7 +94,7 @@ const style = StyleSheet.create({
     fontWeight: "bold",
   },
   title2: {
-    color: "#c94b3c",
+    color: "#c93c54",
     fontSize: 22,
     fontWeight: "bold",
 
@@ -138,7 +138,7 @@ const style = StyleSheet.create({
   itemStatus: {
     fontSize: 12,
     color: "#b91717",
-    backgroundColor: "#ee8d8da6",
+    backgroundColor: "#f2b1b1a6",
     borderRadius: 10,
     paddingVertical: 8,
     paddingHorizontal: 10
